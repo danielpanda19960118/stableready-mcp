@@ -1,0 +1,41 @@
+{
+  "author": "DanielVerse",
+  "bin": {
+    "stableready-mcp-server": "index.js"
+  },
+  "description": "Free MCP server for stablecoin AML/sanctions readiness: 36-control assessment across 6 domains, evidence checklist, screening policy pack and freeze/reject runbooks. Proposed-rule basis, not legal advice.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "lib/core.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://stableready-demo.pages.dev/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stablecoin",
+    "aml",
+    "sanctions",
+    "genius-act",
+    "fintech",
+    "compliance"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "mcpName": "io.github.danielpanda19960118/stableready-mcp",
+  "name": "stableready-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielpanda19960118/stableready-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "version": "1.0.0"
+}
